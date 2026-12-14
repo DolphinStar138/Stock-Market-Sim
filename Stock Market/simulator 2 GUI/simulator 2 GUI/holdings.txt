@@ -1,0 +1,3 @@
+Ticker Shares Avg-Cost Total-Cost
+GOOGL 2.0 268.85 537.70
+TSLA 1.0 349.17 349.17

@@ -1,0 +1,2 @@
+Transaction-ID(S 1,B 1) Date(2026-12-10) Time Ticker Price Number-of-Shares
+b 4 2026-12-12 10:03:50 AAPL 338.65 2

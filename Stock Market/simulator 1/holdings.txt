@@ -1,0 +1,3 @@
+Ticker Shares Avg-Cost Total-Cost
+AAPL 3 200 600
+GOOGL 2 400 800
